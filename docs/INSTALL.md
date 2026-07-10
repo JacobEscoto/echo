@@ -1,6 +1,6 @@
 # Installation Guide
 
-A complete guide on how to install and set up the echo theme for Micro.
+A complete guide on how to install and set up the Echo theme for Micro.
 
 ## 1. Clone the repository
 
@@ -36,6 +36,15 @@ Add the following to your `settings.json` file:
 ### Using the command prompt
 
 Open the command prompt in Micro by pressing `Ctrl+E`, type `set colorscheme echo`, and press **Enter**.
+
+> [!IMPORTANT]
+> To enable true color support, add the following line to your shell RC file:
+>
+> ```bash
+> export MICRO_TRUECOLOR=1
+> ```
+>
+> Supported shells: `bashrc`, `zshrc`, `config.fish`
 
 ## 4. Verify the Installation
 
