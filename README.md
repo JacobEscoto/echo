@@ -3,7 +3,7 @@
 ![Micro editor](https://img.shields.io/badge/Micro%20Editor-2E3192?style=for-the-badge&logo=microeditor&logoColor=white)
 ![MIT License](https://img.shields.io/badge/MIT%20License-orange?style=for-the-badge)
 
-Echo theme is a **warm-dark** theme for [Micro](https://https://micro-editor.github.io/).
+Echo theme is a **warm-dark** theme for [Micro](https://https://micro-editor.github.io/). It is designed for spending long hours in front of the screen reading and editing code, thus reducing eye strain.
 
 ## Preview
 
