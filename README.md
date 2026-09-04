@@ -5,9 +5,10 @@
 
 Echo theme is a **warm-dark** theme for [Micro](https://https://micro-editor.github.io/). It is designed for spending long hours in front of the screen reading and editing code, thus reducing eye strain.
 
-## Preview
-
-![Preview screenshot](docs/screenshots/preview.png)
+<details>
+  <summary><b>Preview</b></summary>
+  <img src="docs/screenshots/preview.png" alt="Terminal Preview" />
+</details>
 
 ## Features
 
